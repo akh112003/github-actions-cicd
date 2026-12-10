@@ -331,30 +331,15 @@ The GitHub Actions workflow executed successfully.
 - Automated tests failed: 0
 - Overall pipeline status: SUCCESS
 
-## 13. Screenshots
+## 13. Project Screenshots
 
-The following screenshots will be added as project execution evidence:
+### 1. Automated Testing
 
-### 1. Node.js Application
-<!-- Add application execution screenshot here -->
+![Automated Testing](screenshots/01-automated-testing.png)
 
-### 2. Automated Testing
-<!-- Add npm test output screenshot here -->
+### 2. GitHub Actions CI/CD Pipeline
 
-### 3. Docker Image and Container
-<!-- Add Docker image and container screenshot here -->
-
-### 4. GitHub Repository
-<!-- Add GitHub repository screenshot here -->
-
-### 5. GitHub Actions Successful Pipeline
-<!-- Add successful GitHub Actions workflow screenshot here -->
-
-### 6. Docker Hub Repository
-<!-- Add Docker Hub tags screenshot here -->
-
-### 7. Docker Image Pull and Execution
-<!-- Add Ubuntu terminal screenshot here -->
+![GitHub Actions](screenshots/02-github-actions.png)
 
 ## 14. Learning Outcomes
 
